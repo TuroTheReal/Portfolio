@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+	<meta name="theme-color" content="#121212">
+	<!--
+		SEO GUIDELINES, placeholders à remplir :
+		53             → numéro de semaine (ex: 12)
+		{{MONTH_FR}}         → nom du mois en français (ex: mars)
+		{{YEAR}}             → année (ex: 2026)
+		Tech Radar Semaine 53 — Cloud, DevOps & Tech (Janvier 2026)        → "Tech Radar, Semaine 53 ({{MONTH_FR}} {{YEAR}})", max 60 chars
+		Tech Radar Semaine 53, AWS invente une nouvelle façon de hausser ses prix, Kubernetes v1.38 suit la progression du drain et plus. → "X articles : headline1, headline2, … et plus.", max 155 chars
+		2027-01-02         → ISO 8601 complet : YYYY-MM-DDT00:00:00Z
+		2026-week-53.html         → ex: 2026-week-12.html
+		16    → nombre total d'articles
+
+		Mois FR : Janvier, Février, Mars, Avril, Mai, Juin,
+		          Juillet, Août, Septembre, Octobre, Novembre, Décembre
+	-->
+	<meta name="description" content="Tech Radar Semaine 53, AWS invente une nouvelle façon de hausser ses prix, Kubernetes v1.38 suit la progression du drain et plus.">
+	<meta name="author" content="Arthur Bernard">
+	<meta name="robots" content="index, follow">
+
+	<title>Tech Radar Semaine 53 — Cloud, DevOps & Tech (Janvier 2026)</title>
+
+	<!-- Open Graph -->
+	<meta property="og:title" content="Tech Radar Semaine 53 — Cloud, DevOps & Tech (Janvier 2026)">
+	<meta property="og:description" content="Tech Radar Semaine 53, AWS invente une nouvelle façon de hausser ses prix, Kubernetes v1.38 suit la progression du drain et plus.">
+	<meta property="og:url" content="https://arthurbernard.dev/fr/tech-radar/2026-week-53.html">
+	<meta property="og:type" content="article">
+	<meta property="og:locale" content="fr_FR">
+	<meta property="og:locale:alternate" content="en_US">
+	<meta property="og:site_name" content="Arthur Bernard">
+	<meta property="og:image" content="https://arthurbernard.dev/assets/img/og-image.webp">
+	<meta property="og:image:alt" content="Tech Radar, Semaine 53 par Arthur Bernard">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="article:published_time" content="2027-01-02">
+
+	<!-- Twitter Card -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Tech Radar Semaine 53 — Cloud, DevOps & Tech (Janvier 2026)">
+	<meta name="twitter:description" content="Tech Radar Semaine 53, AWS invente une nouvelle façon de hausser ses prix, Kubernetes v1.38 suit la progression du drain et plus.">
+	<meta name="twitter:image" content="https://arthurbernard.dev/assets/img/og-image.webp">
+	<meta name="twitter:image:alt" content="Tech Radar, Semaine 53 par Arthur Bernard">
+
+	<!-- JSON-LD -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Article",
+		"headline": "Tech Radar Semaine 53 — Cloud, DevOps & Tech (Janvier 2026)",
+		"description": "Tech Radar Semaine 53, AWS invente une nouvelle façon de hausser ses prix, Kubernetes v1.38 suit la progression du drain et plus.",
+		"datePublished": "2027-01-02",
+		"dateModified": "2027-01-02",
+		"image": "https://arthurbernard.dev/assets/img/og-image.webp",
+		"publisher": {
+			"@type": "Person",
+			"name": "Arthur Bernard",
+			"url": "https://arthurbernard.dev"
+		},
+		"inLanguage": "fr",
+		"author": {
+			"@type": "Person",
+			"name": "Arthur Bernard",
+			"url": "https://arthurbernard.dev"
+		},
+		"mainEntityOfPage": "https://arthurbernard.dev/fr/tech-radar/2026-week-53.html"
+	}
+	</script>
+
+	<!-- Hreflang -->
+	<link rel="alternate" hreflang="en" href="https://arthurbernard.dev/en/tech-radar/2026-week-53.html">
+	<link rel="alternate" hreflang="fr" href="https://arthurbernard.dev/fr/tech-radar/2026-week-53.html">
+	<link rel="alternate" hreflang="x-default" href="https://arthurbernard.dev/en/tech-radar/2026-week-53.html">
+
+	<link rel="canonical" href="https://arthurbernard.dev/fr/tech-radar/2026-week-53.html">
+	<link rel="preload" href="/assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/assets/fonts/dmsans-var.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="../../assets/css/style.css">
+	<link rel="stylesheet" href="../../assets/css/blog.css">
+	<link rel="icon" href="/favicon.ico" sizes="32x32">
+	<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+	<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+	<link rel="manifest" href="/manifest.json">
+
+</head>
+
+<body>
+	<script>(function(){var s=localStorage.getItem('theme');if(s==='light'||(!s&&window.matchMedia('(prefers-color-scheme: light)').matches)){document.body.classList.add('light-theme');var m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f0f1f2';}})()</script>
+
+	<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+	<!-- Header -->
+	<header class="header">
+		<a href="/fr/#Home" class="logo" aria-label="Arthur Bernard, accueil"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path fill="currentColor" d="M10.505 7.442L20.959 5.22A2.544 2.544 0 0 1 22.017 10.197L11.563 12.419A2.544 2.544 0 0 1 10.505 7.442ZM5.515 15.786L25.426 11.554A2.544 2.544 0 0 1 26.485 16.531L6.574 20.764A2.544 2.544 0 0 1 5.515 15.786ZM11.477 21.803L20.437 19.898A2.544 2.544 0 0 1 21.495 24.876L12.535 26.78A2.544 2.544 0 0 1 11.477 21.803Z"/></svg></a>
+		<nav class="nav" aria-label="Navigation principale">
+			<a href="/fr/#Home">Accueil</a>
+			<a href="/fr/services">Prestations</a>
+			<a href="/fr/#About">À propos</a>
+			<a href="/fr/blog">Blog</a>
+			<a href="/fr/tech-radar/" aria-current="page">Tech Radar</a>
+			<a href="#Contact">Contact</a>
+		</nav>
+		<div class="header-actions">
+			<button class="lang-toggle" data-lang="en">EN</button>
+			<span class="lang-sep" aria-hidden="true">|</span>
+			<button class="lang-toggle active" data-lang="fr">FR</button>
+			<label class="switch" aria-label="Changer de thème"><input class="switch__input" type="checkbox" role="switch"><div class="switch__icon"></div><svg class="switch__sun" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><circle class="sun-core" cx="12" cy="12" r="6.5"/><line x1="12" y1="2" x2="12" y2="3" stroke-width="2.5" stroke-linecap="round"/><line x1="12" y1="21" x2="12" y2="22" stroke-width="2.5" stroke-linecap="round"/><line x1="2" y1="12" x2="3" y2="12" stroke-width="2.5" stroke-linecap="round"/><line x1="21" y1="12" x2="22" y2="12" stroke-width="2.5" stroke-linecap="round"/><line x1="5.05" y1="5.05" x2="5.76" y2="5.76" stroke-width="2.5" stroke-linecap="round"/><line x1="18.24" y1="18.24" x2="18.95" y2="18.95" stroke-width="2.5" stroke-linecap="round"/><line x1="5.05" y1="18.95" x2="5.76" y2="18.24" stroke-width="2.5" stroke-linecap="round"/><line x1="18.24" y1="5.76" x2="18.95" y2="5.05" stroke-width="2.5" stroke-linecap="round"/></svg></label>
+		</div>
+		<button class="burger" aria-label="Menu"><svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><line class="line-top" x1="3" y1="11" x2="19" y2="11"/><line class="line-bottom" x1="3" y1="11" x2="19" y2="11"/></svg></button>
+	</header>
+
+	<!-- Slide panel mobile -->
+	<div class="overlay">
+		<div class="overlay-panel">
+			<nav aria-label="Menu">
+				<a href="/fr/#Home">Accueil</a>
+				<a href="/fr/services">Prestations</a>
+				<a href="/fr/#About">À propos</a>
+				<a href="/fr/blog">Blog</a>
+				<a href="/fr/tech-radar/" aria-current="page">Tech Radar</a>
+				<a href="#Contact">Contact</a>
+			</nav>
+			<div class="overlay-bottom">
+				<div class="overlay-lang">
+					<button class="lang-toggle" data-lang="en">EN</button>
+					<span class="lang-sep" aria-hidden="true">|</span>
+					<button class="lang-toggle active" data-lang="fr">FR</button>
+				</div>
+				<label class="switch" aria-label="Changer de thème"><input class="switch__input" type="checkbox" role="switch"><div class="switch__icon"></div><svg class="switch__sun" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><circle class="sun-core" cx="12" cy="12" r="6.5"/><line x1="12" y1="2" x2="12" y2="3" stroke-width="2.5" stroke-linecap="round"/><line x1="12" y1="21" x2="12" y2="22" stroke-width="2.5" stroke-linecap="round"/><line x1="2" y1="12" x2="3" y2="12" stroke-width="2.5" stroke-linecap="round"/><line x1="21" y1="12" x2="22" y2="12" stroke-width="2.5" stroke-linecap="round"/><line x1="5.05" y1="5.05" x2="5.76" y2="5.76" stroke-width="2.5" stroke-linecap="round"/><line x1="18.24" y1="18.24" x2="18.95" y2="18.95" stroke-width="2.5" stroke-linecap="round"/><line x1="5.05" y1="18.95" x2="5.76" y2="18.24" stroke-width="2.5" stroke-linecap="round"/><line x1="18.24" y1="5.76" x2="18.95" y2="5.05" stroke-width="2.5" stroke-linecap="round"/></svg></label>
+			</div>
+		</div>
+	</div>
+
+	<main id="contenu" tabindex="-1">
+		<article class="blog-article radar-edition">
+
+			<!-- En-tête édition -->
+			<header class="article-header" data-fade>
+				<a href="/fr/tech-radar/" class="article-back"><span aria-hidden="true">&larr;</span> Retour au Tech Radar</a>
+				<h1>Tech Radar, Semaine 53</h1>
+				<div class="article-meta">
+					<time datetime="2027-01-02">26 Décembre - 2 Janvier 2027</time>
+					<span class="article-read-time">16 articles</span>
+				</div>
+			</header>
+
+			<!-- Filtre catégories -->
+			<div class="radar-filter-fade"></div>
+			<div class="radar-tags-filter" role="group" aria-label="Filtrer par catégorie" data-fade>
+				<button class="radar-filter-btn active" data-category="all" aria-pressed="true">Tous</button>
+				<button class="radar-filter-btn" data-category="cloud" aria-pressed="false">Cloud</button>
+				<button class="radar-filter-btn" data-category="devops" aria-pressed="false">DevOps</button>
+				<button class="radar-filter-btn" data-category="tech" aria-pressed="false">Tech</button>
+				<button class="radar-filter-btn" data-category="secu" aria-pressed="false">Sécurité</button>
+
+			</div>
+			<div aria-live="polite" class="sr-only" id="filter-status"></div>
+
+			<!-- Corps édition -->
+			<div class="article-body" data-fade>
+
+				<!-- RADAR_CONTENT -->
+
+<h2><span class="radar-tag radar-tag--cloud">Cloud</span></h2>
+
+<div class="radar-edition-item">
+    <h3>AWS invente une nouvelle façon de hausser ses prix</h3>
+    <p>Selon l'article, AWS utiliserait un nouveau mécanisme de hausse tarifaire, débutant par les instances GPU et pouvant s'étendre à d'autres services.</p>
+    <a href="https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : AWS invente une nouvelle façon de hausser ses prix (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Airbus migre vers un cloud français</h3>
+    <p>Le projet vise les workloads sensibles et leur transfert hors d'AWS d'ici fin 2028.</p>
+    <a href="https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Airbus migre vers un cloud français (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Airbus prévoit de migrer plus de 100 systèmes SAP</h3>
+    <p>Le plan sur 10 ans vise à regrouper environ 30 applications sur SAP S/4 HANA, les systèmes RH migrant en premier.</p>
+    <a href="https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Airbus prévoit de migrer plus de 100 systèmes SAP (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Lambda adopte le switching optique co-packagé de Nvidia</h3>
+    <p>Ce fournisseur de cloud GPU devient l'un des premiers néoclouds à déployer cette technologie CPO, avec moins de puissance, de complexité et de latence.</p>
+    <a href="https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Lambda adopte le switching optique co-packagé de Nvidia (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Datacenters adoptent des transformateurs à semi-conducteurs</h3>
+    <p>Les racks GPU à la puissance mégawatt exigent de nouveaux systèmes d'alimentation, poussant les ingénieurs vers les transformateurs à semi-conducteurs.</p>
+    <a href="https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Datacenters adoptent des transformateurs à semi-conducteurs (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<h2><span class="radar-tag radar-tag--devops">DevOps</span></h2>
+
+<div class="radar-edition-item">
+    <h3>Kubernetes v1.38 suit la progression du drain</h3>
+    <p>Les conditions alpha DrainInProgress et Drained permettent à kubectl drain de publier l'état du nœud, désactivées par défaut.</p>
+    <a href="https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Kubernetes v1.38 suit la progression du drain (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Kubernetes v1.38 réduit les allocations de l'API server</h3>
+    <p>Les allocations par requête ont baissé de 30%, portant le plafond d'écriture sain des Pods à 4 800 QPS (x2,7) et réduisant le CPU de 54% à 1 000 QPS.</p>
+    <a href="https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Kubernetes v1.38 réduit les allocations de l'API server (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>GitHub reconstruit sa pile DNS interne</h3>
+    <p>La nouvelle architecture vise à simplifier le diagnostic des pannes entre résolveurs, serveurs DNS faisant autorité et système de synchronisation des enregistrements.</p>
+    <a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : GitHub reconstruit sa pile DNS interne (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<h2><span class="radar-tag radar-tag--tech">Tech</span></h2>
+
+<div class="radar-edition-item">
+    <h3>MariaDB accepte des contributions assistées par IA</h3>
+    <p>Le projet exige qu'un contributeur humain reste responsable de chaque soumission, une approche proche de celle de PostgreSQL.</p>
+    <a href="https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : MariaDB accepte des contributions assistées par IA (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Anomaly lance Blood, un langage pensé pour les agents IA</h3>
+    <p>Ce langage en pré-alpha a déjà attiré 31 000 étoiles GitHub malgré des débuts difficiles, ciblant d'abord les agents de code plutôt que les humains.</p>
+    <a href="https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Anomaly lance Blood, un langage pensé pour les agents IA (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Ladybird atteint le stade alpha sur Windows</h3>
+    <p>Ce navigateur indépendant devient disponible comme alternative aux options dominantes, encore au stade alpha précoce.</p>
+    <a href="https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Ladybird atteint le stade alpha sur Windows (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Ruby 4.1.0 réduit la mémoire et ajoute un GC par Ractor</h3>
+    <p>La version réduit l'usage mémoire de 16% sur railsbench et prépare ZJIT, le compilateur JIT de Ruby, pour la production.</p>
+    <a href="https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Ruby 4.1.0 réduit la mémoire et ajoute un GC par Ractor (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<h2><span class="radar-tag radar-tag--secu">Sécurité</span></h2>
+
+<div class="radar-edition-item">
+    <h3>GitHub corrige une faille menaçant les workflows Actions</h3>
+    <p>Le CTO a indiqué que l'entreprise a agi dans la nuit pour empêcher un acteur malveillant de compromettre certains workflows Actions, perturbant temporairement le service.</p>
+    <a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : GitHub corrige une faille menaçant les workflows Actions (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Des attaquants exploitent une faille UI-TARS non corrigée</h3>
+    <p>Le CVE-2026-81735 (CVSS 10,0) permet l'exécution de commandes arbitraires via une authentification manquante et reste non corrigé dans trois packages npm.</p>
+    <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Des attaquants exploitent une faille UI-TARS non corrigée (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>PaperCut corrige des failles chaînées d'exécution de code</h3>
+    <p>Les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, après le chaînage de jusqu'à quatre bugs sur des serveurs exposés.</p>
+    <a href="https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : PaperCut corrige des failles chaînées d'exécution de code (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+<div class="radar-edition-item">
+    <h3>Des équipes sécurité testent des agents IA autonomes</h3>
+    <p>Les attaquants font déjà tourner des campagnes autonomes qui sondent, échouent et se réécrivent seules, tandis que les défenseurs utilisent l'IA tâche par tâche.</p>
+    <a href="https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html" target="_blank" rel="noopener noreferrer" class="radar-edition-source" aria-label="Lire l'article : Des équipes sécurité testent des agents IA autonomes (s'ouvre dans un nouvel onglet)">Lire l'article →</a>
+</div>
+
+				<!-- /RADAR_CONTENT -->
+
+			</div>
+
+			<!-- Navigation éditions -->
+			<nav class="article-nav" data-fade>
+<!-- RADAR_NAV -->
+
+<a href="/fr/tech-radar/2026-week-52.html" class="article-nav-link article-nav-prev">
+    <span class="article-nav-label">&larr; Édition précédente</span>
+    <span class="article-nav-title">Semaine 52</span>
+</a>
+<!-- /RADAR_NAV -->
+			</nav>
+
+			<p class="radar-edition-disclaimer">Ce Tech Radar est une veille personnelle. Je ne suis pas journaliste, je relaie des informations de sources que j'estime fiables, mais je ne garantis pas leur exactitude. En cas de doute, référez-vous aux sources originales.</p>
+			<a href="/fr/tech-radar/methodology/" class="radar-preview-link radar-preview-link--small">Méthodologie complète : sources, sélection et limites →</a>
+
+		</article>
+	</main>
+
+	<!-- Footer -->
+	<footer class="footer" id="Contact">
+		<div class="footer-band">
+			<div class="footer-band-in">
+				<div>
+					<p class="footer-heading">Un projet d'infrastructure ?</p>
+					<p class="footer-sub">Décrivez votre contexte, je réponds sous 48 heures ouvrées.</p>
+				</div>
+				<a href="/fr/services#contact" class="footer-cta">Demander un devis</a>
+			</div>
+		</div>
+		<div class="footer-bar">
+			<div class="footer-bar-in">
+				<nav class="footer-links" aria-label="Liens secondaires">
+				<a href="/fr/services">Prestations</a>
+				<a href="/fr/blog">Blog</a>
+				<a href="/fr/tech-radar/">Tech Radar</a>
+				<a href="/fr/resume">CV</a>
+				<a href="/fr/legal">Mentions légales</a>
+				</nav>
+				<div class="footer-social">
+					<a href="https://www.linkedin.com/in/arthurbernard92" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+					<a href="https://github.com/TuroTheReal" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+				</div>
+				<p class="footer-copy">Arthur Bernard, entrepreneur individuel (EI). SIRET 109 798 322 00011.</p>
+			</div>
+		</div>
+	</footer>
+
+	<script src="../../assets/script.js" defer></script>
+
+</body>
+</html>
